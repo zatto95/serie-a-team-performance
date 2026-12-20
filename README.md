@@ -16,7 +16,15 @@ at home and match outcomes in Serie A.
 - Seaborn
 
 ## Results
-![Match Results](home_advantage.png)
+![Home Advantage](images/home_advantage.png)
+
+## Home and Away Performance
+
+![Home Advantage](images/venue_gap.png)
+
+## Rolling Form Analysis
+
+![Rolling Form](images/rolling_form.png)
 
 ## Key Findings
 - Home win percentage: 41,8%
